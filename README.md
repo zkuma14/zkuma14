@@ -6,7 +6,7 @@
 | :--- | :--- | :--- | :--- |
 | **유니밋 (Unimeet)** | 대학생 소셜·캠퍼스 라이프 앱 출시 및 운영 (**총 다운로드 200+**) | Flutter, Node.js, PostgreSQL, AWS, Docker | [Repo](링크) · [App](https://play.google.com/store/apps/details?id=com.UniMeet.app&hl=ko) |
 | **유니밋 (Unimeet)  마케팅 자동화** | Claude API·Playwright 기반 SNS 카드뉴스·숏폼 콘텐츠 자동 생성 파이프라인 | React, Fast API, PostgreSQL | [Repo](https://github.com/zkuma14/marketing) |
-| **OuD (Our Diagram)** | LLM·LangGraph 기반 실시간 협업 아키텍처 다이어그램 및 코드/DDL 자동 생성 플랫폼 (**상명대 캡스톤 최우수상**) | React, Spring Boot, FastAPI, LangGraph, CRDT | [Repo](링크) · [Portfolio](링크) |
+| **OuD (Our Diagram)** | LLM·LangGraph 기반 실시간 협업 아키텍처 다이어그램 및 코드/DDL 자동 생성 플랫폼 (**상명대 캡스톤 최우수상**) | React, Spring Boot, FastAPI, LangGraph, CRDT | [Repo](https://github.com/zkuma14/OuD) |
 | **운동할 지도** | 공공 체육시설 데이터 기반 스포츠 매칭·추천 앱 (원스토어 출시) | Flutter, FastAPI, PostgreSQL, Kakao Map | [Repo](https://github.com/zkuma14/Donji) [App](https://m.onestore.co.kr/v2/ko-kr/app/0001003323)|
 
 
